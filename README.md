@@ -4,6 +4,7 @@
 
 This project presents an interactive Power BI dashboard for analyzing state-wise rainfall patterns across India using actual rainfall, normal rainfall, and rainfall deviation data.
 The dashboard helps identify:
+
 •	Rainfall distribution across states and regions 
 •	Deviation from normal rainfall 
 •	Seasonal rainfall trends (Monsoon vs Non-Monsoon) 
@@ -11,6 +12,7 @@ The dashboard helps identify:
 •	Regional rainfall insights 
 ________________________________________
 **🎯 Objectives**
+
 •	Compare Actual Rainfall vs Normal Rainfall 
 •	Analyze rainfall deviation (%) 
 •	Classify states into Rain Categories 
@@ -18,6 +20,7 @@ ________________________________________
 •	Build an interactive one-page dashboard using Power BI 
 ________________________________________
 **📂 Dataset Information**
+
 The dataset contains 501 records with the following columns:
 •	Date (Month) 
 •	State Code 
@@ -33,6 +36,7 @@ Additional engineered columns:
 •	Region 
 ________________________________________
 **🛠 Tools & Technologies**
+
 •	Microsoft Power BI 
 •	Microsoft Excel 
 •	Data Cleaning & Transformation 
@@ -41,6 +45,7 @@ ________________________________________
 ________________________________________
 **📊 Dashboard Features**
 KPI Cards
+
 •	Total Actual Rainfall 
 •	Total Normal Rainfall 
 •	Average Deviation (%)
@@ -48,6 +53,7 @@ KPI Cards
 •	Large Deficient States 
 •	Large Excess States 
 Visualizations
+
 •	India Filled Map (State-wise Rainfall) 
 •	Actual vs Normal Rainfall by State 
 •	Rain Category Distribution (Donut Chart) 
@@ -57,12 +63,14 @@ Visualizations
 •	Top 5 Rainfall States 
 ________________________________________
 **🔄 Interactive Features**
+
 •	Dynamic slicers (State, Region, Season, Date) 
 •	Cross-filtering visuals 
 •	Drill-through analysis 
 •	Navigation buttons 
 ________________________________________
 **📈 Key Insights**
+
 •	Monsoon contributes the majority of annual rainfall. 
 •	Significant variation exists across Indian regions. 
 •	Some states show persistent rainfall deficiency. 
