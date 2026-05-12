@@ -6,9 +6,13 @@ This project presents an interactive Power BI dashboard for analyzing state-wise
 The dashboard helps identify:
 
 •	Rainfall distribution across states and regions 
+
 •	Deviation from normal rainfall 
-•	Seasonal rainfall trends (Monsoon vs Non-Monsoon) 
+
+•	Seasonal rainfall trends (Monsoon vs Non-Monsoon)
+
 •	Rainfall category distribution (Deficient, Normal, Excess) 
+
 •	Regional rainfall insights 
 ________________________________________
 **🎯 Objectives**
