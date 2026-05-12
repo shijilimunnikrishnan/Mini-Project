@@ -1,5 +1,6 @@
 # Mini-Project
 **🌧️ Rainfall Analysis Dashboard: Actual vs Normal Rainfall Across Indian States**
+
 **📌 Project Overview**
 
 This project presents an interactive Power BI dashboard for analyzing state-wise rainfall patterns across India using actual rainfall, normal rainfall, and rainfall deviation data.
@@ -30,6 +31,7 @@ ________________________________________
 **📂 Dataset Information**
 
 The dataset contains 501 records with the following columns:
+
 •	Date (Month) 
 
 •	State Code 
@@ -45,6 +47,7 @@ The dataset contains 501 records with the following columns:
 •	Percentage Deviation from Normal 
 
 Additional engineered columns:
+
 •	Rain Category 
 
 •	Season (Monsoon / Non-Monsoon) 
