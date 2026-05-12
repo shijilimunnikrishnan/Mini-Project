@@ -1,4 +1,3 @@
-# Mini-Project
 **🌧️ Rainfall Analysis Dashboard: Actual vs Normal Rainfall Across Indian States**
 
 **📌 Project Overview**
