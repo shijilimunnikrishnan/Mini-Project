@@ -1,6 +1,7 @@
 # Mini-Project
 **🌧️ Rainfall Analysis Dashboard: Actual vs Normal Rainfall Across Indian States**
 **📌 Project Overview**
+
 This project presents an interactive Power BI dashboard for analyzing state-wise rainfall patterns across India using actual rainfall, normal rainfall, and rainfall deviation data.
 The dashboard helps identify:
 •	Rainfall distribution across states and regions 
